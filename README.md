@@ -30,3 +30,13 @@ Static, fixed-interval traffic signals often create bottlenecks when traffic dem
 ```bash
 git clone [https://github.com/Arishta06/smart-traffic-light-automation.git](https://github.com/Arishta06/smart-traffic-light-automation.git)
 cd smart-traffic-light-automation
+
+### 2. Run the Simulation
+```bash
+python main.py
+Future Enhancements
+Add customizable traffic density profiles (peak vs. off-peak hours) and emergency-vehicle priority logic.
+
+Export simulation metrics (average wait time, throughput per cycle, phase durations) for visual comparison.
+
+Build an interactive dashboard or 2D grid visualizer to watch signal transitions in real time.
